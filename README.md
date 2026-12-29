@@ -11,7 +11,7 @@
 | [哈瓦那潮汐](https://shfzhangjian.github.io/AI_GAME/meridian/?mission=cuba) | 指挥美国舰队登陆、夺港，接应三类海运补给。步兵与装甲协同控制指挥部 12 秒。 | [2 分 34 秒](https://shfzhangjian.github.io/AI_GAME/meridian/media/havana.mp4) |
 | [逆潮](https://shfzhangjian.github.io/AI_GAME/meridian/?mission=counter) | 在三处虚构战区共享能量，调度无人机群、导弹与地面分队。105 秒内三线都要达到 6 格并保持 6 秒。 | [44 秒](https://shfzhangjian.github.io/AI_GAME/meridian/media/counter.mp4) |
 
-[哈瓦那城市图](https://shfzhangjian.github.io/AI_GAME/meridian/?atlas=havana)　·　[东京湾遭遇战](https://shfzhangjian.github.io/AI_GAME/meridian/?view=encounter&nation=CHN)　·　[Windows x64 离线版](https://github.com/shfzhangjian/AI_GAME/releases/download/v1/Meridian-Cities-Windows-x64.zip)
+[动作与建筑破坏测试 · 15 秒](https://shfzhangjian.github.io/AI_GAME/meridian/media/motion-check.mp4)　·　[哈瓦那城市图](https://shfzhangjian.github.io/AI_GAME/meridian/?atlas=havana)　·　[东京湾遭遇战](https://shfzhangjian.github.io/AI_GAME/meridian/?view=encounter&nation=CHN)　·　[Windows x64 离线版](https://github.com/shfzhangjian/AI_GAME/releases/download/v1/Meridian-Cities-Motion2-Windows-x64.zip)
 
 两条任务均为虚构剧情。城市地形取材于公开地图，军事部署与低轨监视画面由游戏模拟。部分装备沿用游戏内现有模型。
 

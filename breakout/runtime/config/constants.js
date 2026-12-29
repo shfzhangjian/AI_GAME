@@ -1,0 +1,1 @@
+export const VIEW={width:960,height:640},PHYSICS={step:1/120,maxSpeed:560,speedUpPerKill:1.006,minVy:70},PADDLE={w:112,h:14,y:VIEW.height-44,keySpeed:620,maxBounceAngle:Math.PI/3},BALL={r:8,trail:14},SCORE_CFG={comboWindow:1.6,comboStep:.25,maxMult:5,speedBonusK:1200},START_LIVES=3;

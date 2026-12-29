@@ -1,0 +1,1 @@
+export function blockedCircle(c,t,r,o){for(const n of c.boxes)if(t>n.min.x-o&&t<n.max.x+o&&r>n.min.z-o&&r<n.max.z+o)return!0;for(const n of c.circles){const e=t-n.x,f=r-n.z,s=o+n.r;if(e*e+f*f<s*s)return!0}return!1}

@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>铁颚 · 战车竞速与武装乱斗</title>
+<meta name="description" content="驾驶十二辆战车，在霜铁山脊和赤铜矿场与七名对手争夺冠军，或在三座竞技场挑战武装乱斗。">
+<meta name="theme-color" content="#0b0f13"><link rel="icon" href="data:,">
+<style>*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{width:100%;height:100%;margin:0;overflow:hidden;overscroll-behavior:none;background:#090e15;color:#faf9f3;font-family:PingFang SC,Microsoft Yahei,Noto Sans CJK SC,sans-serif;user-select:none;-webkit-user-select:none;touch-action:none}:root{--gold: #ffbc27;--faint: #a8b1ba;--line: #ffffff28;--pad: 4.15vw;--icon: clamp(18px, 1.48vw, 28px);--regular: clamp(14px, 1.06vw, 21px);--btn: clamp(42px, 7.15vh, 83px)}[hidden]{display:none!important}button,input{font:inherit;color:inherit;cursor:pointer}button{border:0;background:none;display:inline-flex;align-items:center;justify-content:center;gap:.6em;white-space:nowrap;transition:color .14s,background-color .14s,border-color .14s,filter .14s;touch-action:manipulation}button:hover{color:var(--gold)}button:active{filter:brightness(.81)}button:focus-visible,input:focus-visible{outline:2px solid #fff;outline-offset:3px}svg{flex:none}.ic{height:var(--icon);width:var(--icon)}.icon{width:calc(var(--icon) * 1.95);height:calc(var(--icon) * 1.95);padding:0}#world,#gauges,#garage,#boot,#modal,.veil{position:fixed;inset:0;width:100%;height:100%}#world{touch-action:none}#gauges,#garage,.veil{pointer-events:none}#garage button,#garage nav,#garage .track,#garage .selector{pointer-events:auto}.veil{background:linear-gradient(180deg,#050a10dc,#070c1320 21%,transparent 39%,transparent 54%,#070c1266 68%,#080c12f7 85%,#080c11 100%),linear-gradient(90deg,#060b12f7,#060b12b8 12%,transparent 30%,transparent 70%,#05091147 82%,#040a11cb 100%)}header,.brand,nav,.classLine,.stat,.caption,.ticks,.best,.dialogHead,.option,.select,.help>div,.weapon,.orbit,.keys,.actions,.bar{display:flex;align-items:center}header,footer,.identity,.track,.orbit{position:absolute}header{top:3.8%;left:var(--pad);right:var(--pad);justify-content:space-between}.brand{gap:1vw}.brand svg{height:clamp(37px,4.3vw,74px);color:var(--gold);transform:skew(-8deg)}.brand strong,h1,h2,h3,.action{font-weight:1000;line-height:1.05}.brand strong{font-size:clamp(34px,3.4vw,68px);letter-spacing:.025em;transform:skew(-12deg) scaleX(1.04);-webkit-text-stroke:.047em currentColor}.brand em{width:1px;height:2vw;min-height:20px;margin:0 .81vw 0 .95vw;transform:skew(-12deg);background:#ffffff4f}.brand span{font-size:clamp(16px,1.35vw,26px);font-weight:700;letter-spacing:.17em;color:#e0e5e8}nav{gap:.56vw;font-size:var(--regular)}.guide{padding-right:1.66vw;margin-right:.46vw;border-right:1px solid #ffffff45}.identity{left:var(--pad);top:41.5%;transform:translateY(-50%);width:min(18.3vw,36vh);text-shadow:0 2px 12px #090e168c}.slashes{display:inline-flex;height:1em;gap:.17em;transform:skew(-18deg);margin:0 .17em}.slashes i{width:.31em;background:var(--gold)}.slashes i:first-child{opacity:.35}.slashes i:nth-child(2){opacity:.68}.classLine{color:var(--gold);font-size:var(--regular);letter-spacing:.15em;font-weight:750;gap:.68em}h1{margin:1.4vh 0 2vh;font-size:min(5.3vw,9vh);transform:skew(-11deg);-webkit-text-stroke:.034em;letter-spacing:.035em;white-space:nowrap}.weapon{gap:.63em;font-weight:700;font-size:clamp(15px,1.31vw,25px);color:#e8e8e6;white-space:nowrap}.weapon .ic{color:var(--gold);width:1.72em;height:1.72em}.spec{margin-top:2.48vh;border-top:1px solid #ffffff3e;padding-top:1.17vh}.stat{gap:.55vw;font-size:var(--regular);height:clamp(25px,4.05vh,52px);font-weight:600;white-space:nowrap}.stat .ic{color:#c7d0d6;width:1.2em;height:1.2em}.stat b,.best b,.trackName span{font-family:Arial Narrow,Arial,sans-serif;font-variant-numeric:tabular-nums}.stat b{font-style:italic;width:1.36em;text-align:right;font-weight:900}.segments{flex:1;height:clamp(6px,.89vh,13px);transform:skew(-17deg);margin-left:.27vw;background:#c7d3e23d;mask-image:repeating-linear-gradient(to right,#000 0 calc(10% - 2px),transparent calc(10% - 2px) 10%)}.segments i{display:block;background:var(--gold);height:100%}.track{right:var(--pad);top:41.5%;transform:translateY(-50%);width:18.65vw}.caption{font-size:clamp(15px,1.22vw,24px);font-weight:700;letter-spacing:.06em;gap:.45em;margin-bottom:1.52vh}.caption svg,.best svg{color:var(--gold)}.ticks{margin-left:auto;gap:.27em}.ticks i{height:.22em;width:1.26em;transform:skew(-22deg);background:#ffffff54}.ticks .on{background:var(--gold)}.location{aspect-ratio:1.66;position:relative;width:100%;background-position:50% center;background-size:cover;border:1px solid #ffffff56;clip-path:polygon(0 0,calc(100% - 13px) 0,100% 13px,100% 100%,0 100%)}.location .icon{position:absolute;top:39%;height:27%;width:11.6%;transform:translateY(-50%);background:#050a11a1}.location .icon:nth-child(2){right:0}.location .icon:hover{background:#050a11f0}.trackName{position:absolute;left:0;bottom:0;width:100%;justify-content:space-between;padding:1.34vh .95vw;align-items:baseline}.trackName strong{font-size:clamp(18px,1.71vw,39px);font-weight:900;transform:skew(-8deg);letter-spacing:.01em}.trackName span{font-size:clamp(12px,1vw,19px);font-weight:600}.best{font-size:var(--regular);color:#d8dfe2;gap:.58em;background:#0c1219c9;padding:1.5vh 1vw;border-bottom:1px solid #ffffff30}.best .ic{width:1.17em;height:1.17em}.best b{margin-left:auto;font-weight:600;letter-spacing:.03em}.orbit{top:70%;left:50%;transform:translate(-50%,-50%);font-size:var(--regular);font-weight:550;color:#eee;gap:.55em;text-shadow:0 1px 5px #000;background:#090e15a3;border:1px solid #ffffff24;padding:.34em .92em;border-radius:40px;white-space:nowrap}footer{left:var(--pad);right:var(--pad);bottom:4.14%;display:grid;gap:3.25vh}.selector{display:grid;grid-template-columns:repeat(12,1fr);gap:.64vw;position:relative;transform:skew(-7deg)}.selector button{min-width:0;flex-direction:column;height:clamp(62px,10.44vh,132px);padding:.4vh .05vw .55vh;gap:.12vh;border:1px solid #9bacc243;background:linear-gradient(140deg,#273440e6,#121921ee);overflow:hidden;position:relative}.selector img,.selector b{transform:skew(7deg)}.selector img{height:71%;width:100%;object-fit:contain;pointer-events:none;filter:drop-shadow(0 4px 3px #0009)}.selector b{font-size:clamp(12px,1.01vw,21px);font-weight:650;line-height:1.32}.selector button:hover{border-color:#d8dfe4ad;background:#384450}.selector .chosen,.selector .chosen:hover{background:linear-gradient(150deg,#443521,#251c11);border-color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold);color:var(--gold)}.selector .chosen:after{content:"";position:absolute;right:0;top:0;border-right:.89vw solid var(--gold);border-bottom:.89vw solid transparent}.action,.bar button,.pauseList button{font-size:clamp(16px,1.37vw,32px);border:1px solid #aab9c25e;background:#1b222b;color:#fafaf7;letter-spacing:.059em;min-height:var(--btn);padding:0 2.48vw;transform:skew(-7deg);font-weight:750}.action .ic{height:1.31em;width:1.31em}.action:hover,.bar button:hover,.pauseList button:hover{background:#343e4b;border-color:#ced1d7}.action.setup{padding:0 1.8vw;background:none;color:#b9c4ce;border-color:transparent;font-size:clamp(14px,1.1vw,23px)}.setup:hover{color:#fff}.actions{gap:.8vw}.tour{margin-left:auto}.actions .race,.gold,.bar .gold,.pauseList .gold{color:#161612;background:var(--gold);border-color:var(--gold);font-weight:900}.gold:hover,.actions .race:hover,.bar .gold:hover,.pauseList .gold:hover{background:#ffd25a;border-color:#ffde78;color:#19150b}.actions .race{font-size:clamp(19px,1.67vw,37px);width:21.1vw;justify-content:center;position:relative;gap:.61em;-webkit-text-stroke:.018em}.race:before{content:"";width:2.35vw;height:100%;position:absolute;left:0;top:0;background:repeating-linear-gradient(105deg,transparent 0 6px,#7a420038 6px 10px)}.race .ic:last-child{width:.9em;position:absolute;right:1.24vw;opacity:.59}.keys{margin-left:auto;gap:.45em;font-size:var(--regular);color:var(--faint)}kbd{font-family:inherit;font-size:.9em;font-weight:700;background:#212832;border:1px solid #8996a15c;border-bottom-width:2px;min-width:1.89em;text-align:center;border-radius:4px;padding:.16em .33em;color:#e2e8ed}#modal,#boot{display:flex;justify-content:center;align-items:center;background:#060a10bb;backdrop-filter:blur(7px);pointer-events:auto}article{width:min(590px,94vw);max-height:92dvh;overflow:auto;touch-action:pan-y;background:linear-gradient(140deg,#222c36,#11171f 68%);border:1px solid #8592a44d;padding:clamp(18px,3.2vh,38px);box-shadow:0 18px 74px #0009;border-top:3px solid var(--gold);font-size:16px}.compact{max-width:386px}.dialogHead{margin-bottom:1.7vh;gap:.83em}.dialogHead h2{margin:0;transform:skew(-8deg);font-size:clamp(24px,3.18vh,36px)}.dialogHead .icon{margin-left:auto}.option{justify-content:space-between;min-height:clamp(43px,6.15vh,64px);gap:12px;border-top:1px solid var(--line);font-size:15px}.option span{white-space:nowrap}.select{gap:4px}.select button{padding:.59em .86em;color:#dde2e3;background:#0c121b;min-width:61px;font-size:14px}.select .sel{background:#ffc038;color:#111920;font-weight:800}.option input{margin-left:auto;width:47%;accent-color:var(--gold)}.option b{min-width:42px;font-size:14px;text-align:right;font-variant-numeric:tabular-nums}.help{display:grid;grid-template-columns:1fr 1fr;gap:9px}.help>div{gap:.68em;font-size:14px}.help kbd{min-width:5.36em}article p{font-size:14px;line-height:1.75;color:#bcc7d1;margin-bottom:0}.bar{justify-content:flex-end;gap:10px;margin-top:2.34vh}.bar button,.pauseList button{min-height:46px;font-size:17px;padding:0 1.44em}.pauseList{display:grid;gap:10px}.pauseList button{height:clamp(48px,6.8vh,69px)}article h3{color:var(--gold);font-size:19px;line-height:1.4}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:.86vh .7em;text-align:left;border-bottom:1px solid var(--line)}th{font-size:14px;color:#a3b2c0}td:last-child,th:last-child{text-align:right}.me{background:#ed9f2029;color:var(--gold);font-weight:800}#toast{position:fixed;left:50%;top:15%;transform:translate(-50%);padding:.6em 1em;background:#10181fea;font-size:clamp(15px,1.35vw,29px);font-weight:650;border-left:4px solid var(--gold);pointer-events:none;white-space:nowrap}#toast:empty{display:none}#boot{background:radial-gradient(ellipse at center,#202933,#090e14);text-align:center}#boot h1{color:var(--gold);font-size:56px;line-height:1.5}#boot p{font-size:14px;color:#b3bfca}.load{width:min(360px,74vw);height:5px;transform:skew(-14deg);background:#27323c}.load i{display:block;height:100%;background:var(--gold);width:0;transition:width .15s}#retry{background:var(--gold);color:#151922;padding:10px 24px;font-weight:700}#quick{position:fixed;right:2.5vw;top:3.25vh;display:flex;gap:5px;flex-direction:row-reverse}#quick button,#touch button{background:#0b121ccb;border:1px solid #eeeff45c;border-radius:4px;touch-action:none}#quick button{min-width:40px;height:40px}#touch{position:fixed;inset:0;pointer-events:none}#touch button{pointer-events:auto;font-weight:800;min-height:45px;min-width:45px;padding:0 6px}#touch .hot{background:#fcba2ddf;color:#141616}.stick,.touchSet{position:absolute;bottom:max(12px,3vh);display:flex;gap:6px}.stick{left:3vw}.stick button{width:clamp(47px,9vw,80px);height:clamp(50px,13vh,77px)}.touchSet{right:3vw;display:grid;grid-template-columns:repeat(4,1fr);font-size:14px}.touchSet button{height:clamp(44px,11vh,62px);width:clamp(46px,7.3vw,77px)}@media(max-width:1040px){:root{--pad: 3.1vw}.identity,.track{width:21vw}.stat{font-size:13px}.keys{display:none}.best{font-size:12px}.selector{gap:.47vw}.trackName strong{font-size:16px}.trackName span{font-size:11px}.selector button{height:10.2vh}.actions .race{width:24vw}}@media(max-aspect-ratio:5/4)and (min-width:761px){.identity,.track{top:36%}.spec{margin-top:1vh}.stat{height:3vh}.identity{width:20vw}.trackName{flex-wrap:wrap;gap:1px}.best{flex-wrap:wrap}.best .ic{display:none}.selector img{height:60%}}@media(max-width:760px)and (max-aspect-ratio:5/4){:root{--pad: 4.3vw;--btn: 5.7dvh;--icon: 19px}header{top:2%}.brand strong{font-size:30px}.brand svg{height:34px}.brand span,.brand em,.guide,.orbit,.keys{display:none}.veil{background:linear-gradient(#060b12eb,#060b121a 18%,transparent 33%,#070c12dd 48%,#070c12 74%)}.identity,.track{top:48%;transform:none;width:43vw}.classLine{font-size:12px}.identity h1{font-size:clamp(23px,4.1dvh,38px);margin:.65vh 0}.weapon{font-size:13px}.weapon .ic{width:19px}.stat{height:2.29dvh;font-size:12px;gap:.95vw}.stat .ic{display:none}.segments{height:5px}.spec{padding-top:.55vh;margin-top:.7vh}.track{width:41.6vw}.caption{font-size:13px;margin-bottom:1vh}.location{height:12.4dvh;aspect-ratio:auto}.trackName{padding:1vw 1.5vw}.trackName strong{font-size:15px}.trackName span{font-size:10px}.location .icon{width:22%;height:42%}.best{font-size:11px;padding:1vh 1.1vw}.best .ic{display:none}footer{bottom:max(env(safe-area-inset-bottom),1.9vh);gap:1.6dvh}.selector{display:flex;overflow-x:auto;scrollbar-width:none;touch-action:pan-x;transform:none;gap:6px}.selector button{flex:none;width:20.5vw;height:10.3dvh}.selector b,.selector img{transform:none}.actions{display:grid;grid-template-columns:1fr 1fr;gap:.88dvh 2.36vw}.action,.action.setup,.actions .race,.tour{width:100%;margin:0;font-size:15px}.race .ic:last-child{display:none}.option,.select button{font-size:13px}.select button{min-width:40px;padding:9px 8px}.help{grid-template-columns:1fr}.help>div{font-size:13px}.bar button{padding:0 14px}td,th{font-size:13px;padding:1vh 5px}}@media(max-height:560px)and (orientation:landscape){:root{--pad: 3.25vw;--icon: 16px;--btn: 10vh}header{top:2.2%}.brand strong{font-size:6.1vh}.brand svg{height:7vh}.brand span,.guide,.classLine,.stat,.weapon,.caption,.best{font-size:12px}.identity,.track{top:39%}.identity{width:19.7vw}.track{width:19.8vw}.stat{height:5.5vh}.spec{margin-top:1.4vh}.stat .ic,.best .ic,.orbit,.keys{display:none}.trackName{padding:.7vh 1vw}.trackName strong{font-size:14px}.trackName span{font-size:10px}.best{font-size:11px}.action,.actions .race,.action.setup{font-size:14px}.selector button{height:14vh}.selector b{font-size:10px}.selector img{height:65%}footer{gap:2.1vh;bottom:3vh}}
+</style></head>
+<body>
+<canvas id="world" aria-label="三维战车场景"></canvas>
+<main id="garage" hidden></main>
+<canvas id="gauges" hidden></canvas>
+<div id="quick" hidden></div><div id="touch" hidden></div>
+<div id="modal" hidden></div>
+<div id="toast" role="status"></div>
+<div id="boot"><div><h1>铁 颚</h1><div class="load"><i></i></div><p id="loading">正在准备车库</p><button hidden id="retry" onclick="location.reload()">重新加载</button></div></div>
+<script>(()=>{var R=[["e2b198c126e22aac2f2a.bin",262144],["980900563ac48db07af0.bin",262144],["f3134e7f976e3abfd9bc.bin",262144],["8e8114dfc9f41c2a833c.bin",262144],["0257d5cea4ab2ae796da.bin",262144],["f6e6552b6f996cc4720e.bin",262144],["ad844dd505e8e5646b36.bin",262144],["7b0cd48384d623e2eaaf.bin",262144],["68e826b8298efc50c61a.bin",5781]],u=Uint8Array,U=Uint16Array,xr=Int32Array,ir=new u([0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,0,0,0,0]),ar=new u([0,0,0,0,1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13,0,0]),zr=new u([16,17,18,0,8,7,9,6,10,5,11,4,12,3,13,2,14,1,15]),or=function(r,t){for(var n=new U(31),a=0;a<31;++a)n[a]=t+=1<<r[a-1];for(var i=new xr(n[30]),a=1;a<30;++a)for(var c=n[a];c<n[a+1];++c)i[c]=c-n[a]<<5|a;return{b:n,r:i}},fr=or(ir,2),sr=fr.b,Ar=fr.r;sr[28]=258,Ar[258]=28;var hr=or(ar,0),Mr=hr.b,$r=hr.r,W=new U(32768);for(o=0;o<32768;++o)z=(o&43690)>>1|(o&21845)<<1,z=(z&52428)>>2|(z&13107)<<2,z=(z&61680)>>4|(z&3855)<<4,W[o]=((z&65280)>>8|(z&255)<<8)>>1;var z,o,E=(function(r,t,n){for(var a=r.length,i=0,c=new U(t);i<a;++i)r[i]&&++c[r[i]-1];var p=new U(t);for(i=1;i<t;++i)p[i]=p[i-1]+c[i-1]<<1;var s;if(n){s=new U(1<<t);var l=15-t;for(i=0;i<a;++i)if(r[i])for(var g=i<<4|r[i],h=t-r[i],e=p[r[i]-1]++<<h,f=e|(1<<h)-1;e<=f;++e)s[W[e]>>l]=g}else for(s=new U(a),i=0;i<a;++i)r[i]&&(s[i]=W[p[r[i]-1]++]>>15-r[i]);return s}),O=new u(288);for(o=0;o<144;++o)O[o]=8;var o;for(o=144;o<256;++o)O[o]=9;var o;for(o=256;o<280;++o)O[o]=7;var o;for(o=280;o<288;++o)O[o]=8;var o,ur=new u(32);for(o=0;o<32;++o)ur[o]=5;var o,dr=E(O,9,1),Sr=E(ur,5,1),N=function(r){for(var t=r[0],n=1;n<r.length;++n)r[n]>t&&(t=r[n]);return t},m=function(r,t,n){var a=t/8|0;return(r[a]|r[a+1]<<8)>>(t&7)&n},V=function(r,t){var n=t/8|0;return(r[n]|r[n+1]<<8|r[n+2]<<16)>>(t&7)},Cr=function(r){return(r+7)/8|0},Dr=function(r,t,n){return(t==null||t<0)&&(t=0),(n==null||n>r.length)&&(n=r.length),new u(r.subarray(t,n))},Ur=["unexpected EOF","invalid block type","invalid length/literal","invalid distance","stream finished","no stream handler",,"no callback","invalid UTF-8 data","invalid extra field","date not in range 1980-2099","filename too long","stream finishing","invalid zip data","comment too long"],x=function(r,t,n){var a=new Error(t||Ur[r]);if(a.code=r,Error.captureStackTrace&&Error.captureStackTrace(a,x),!n)throw a;return a},Tr=function(r,t,n,a){var i=r.length,c=a?a.length:0,p=i*8,s=!n,l=t.i,g=s||l!=2,h=t.f||0,e=t.p||0,f=t.b||0,y=t.l,S=t.d,A=t.m,M=t.n;if(!i||h&&!y)return s?new u(0):n.subarray(0,t.b||0);s&&(n=new u(i*3));var T=function(tr){var nr=n.length;if(tr>nr){var er=new u(Math.max(nr*2,tr));er.set(n),n=er}};do{if(!y){h=m(r,e,1);var F=m(r,e+1,3);if(e+=3,F)if(F==1)y=dr,S=Sr,A=9,M=5;else if(F==2){var j=m(r,e,31)+257,Y=m(r,e+10,15)+4,J=j+m(r,e+5,31)+1;e+=14;for(var I=new u(J),P=new u(19),v=0;v<Y;++v)P[zr[v]]=m(r,e+v*3,7);e+=Y*3;for(var K=N(P),cr=(1<<K)-1,pr=E(P,K,1),v=0;v<J;){var Q=pr[m(r,e,cr)];e+=Q&15;var w=Q>>4;if(w<16)I[v++]=w;else{var C=0,Z=0;for(w==16?(Z=3+m(r,e,3),e+=2,C=I[v-1]):w==17?(Z=3+m(r,e,7),e+=3):w==18&&(Z=11+m(r,e,127),e+=7);Z--;)I[v++]=C}}var X=I.subarray(0,j),d=I.subarray(j);A=N(X),M=N(d),y=E(X,A,1),S=E(d,M,1)}else x(1);else{var w=Cr(e)+4,G=r[w-4]|r[w-3]<<8,$=w+G;if($>i){l&&x(0);break}g&&T(f+G),n.set(r.subarray(w,Math.min($,w+n.length-f)),f),t.b=f+=G,t.p=e=$*8,t.f=h;continue}if(e>p){l&&x(0);break}}g&&T(f+131072);for(var gr=(1<<A)-1,yr=(1<<M)-1,b=e;;b=e){var C=y[V(r,e)&gr],D=C>>4;if(e+=C&15,e>p){l&&x(0);break}if(C||x(2),D<256)n[f++]=D;else if(D==256){b=e,y=null;break}else{var k=D-254;if(D>264){var v=D-257,B=ir[v];k=m(r,e,(1<<B)-1)+sr[v],e+=B}var L=S[V(r,e)&yr],H=L>>4;L||x(3),e+=L&15;var d=Mr[H];if(H>3){var B=ar[H];d+=V(r,e)&(1<<B)-1,e+=B}if(e>p){l&&x(0);break}g&&T(f+131072);var _=f+k;if(f<d){var rr=c-d,wr=Math.min(d,_);for(rr+f<0&&x(3);f<wr;++f)n[f]=a[rr+f]}for(;f<_;++f)n[f]=n[f-d]}}t.l=y,t.p=b,t.b=f,t.f=h,y&&(h=1,t.m=A,t.d=S,t.n=M)}while(!h&&(g||f<n.length));return f!=n.length&&s?Dr(n,0,f):n.subarray(0,f)},Fr=new u(0),Ir=function(r){(r[0]!=31||r[1]!=139||r[2]!=8)&&x(6,"invalid gzip data");var t=r[3],n=10;t&4&&(n+=(r[10]|r[11]<<8)+2);for(var a=(t>>3&1)+(t>>4&1);a>0;a-=!r[n++]);return n+(t&2)},Br=function(r){var t=r.length;return(r[t-4]|r[t-3]<<8|r[t-2]<<16|r[t-1]<<24)>>>0};function lr(r,t){var n=Ir(r),a=r.length-n-8,i=Br(r);return(a<0||i>a*1032)&&x(6,"invalid gzip data"),Tr(r.subarray(n,-8),{i:2},t&&t.out||new u(i),t&&t.dictionary)}var Er=typeof TextDecoder<"u"&&new TextDecoder,Or=0;try{Er.decode(Fr,{stream:!0}),Or=1}catch{}var q=document.getElementById("loading"),vr=document.querySelector(".load i"),Zr=document.getElementById("retry");async function qr(){try{let r;{let n=R,a=n.reduce((s,l)=>s+l[1],0),i=n.map(()=>0),c=await Promise.all(n.map(async([s,l],g)=>{for(let h=0;h<4;h++)try{i[g]=0;let e=await fetch("./data/"+s,{signal:AbortSignal.timeout(25e3)});if(!e.ok)throw Error();let f=e.body.getReader(),y=new Uint8Array(l);for(;;){let{done:S,value:A}=await f.read();if(S)break;y.set(A,i[g]),i[g]+=A.length;let M=i.reduce((T,F)=>T+F)/a*100;vr.style.width=M+"%",q.textContent="正在加载战车与赛道　"+Math.floor(M)+"%"}if(i[g]!==l)throw Error();return y}catch(e){if(h===3)throw e;q.textContent="连接中断，正在重试",await new Promise(f=>setTimeout(f,460*(h+1)))}}));r=new Uint8Array(a);let p=0;for(let s of c)r.set(s,p),p+=s.length}q.textContent="正在启动引擎",vr.style.width="100%";let t=document.createElement("script");t.textContent=new TextDecoder().decode(lr(r)),document.body.append(t)}catch{q.textContent="加载失败，请检查网络后重试",Zr.hidden=!1}}qr()})();
+</script>
+<template id="notices">《铁颚》战车竞速
+车辆设计、标志、涂装、车库、场景、路线、竞技场、物理与玩法为本项目原创。
+模型和概念图由项目内的几何生成器及渲染工具制作。未使用第三方车模或其他游戏的资源。
+材质和缩略图在本地生成。字体由系统提供。没有嵌入字体、音乐、录音样本或其他作品的音轨。
+音效由 Web Audio API 合成。播报仅使用浏览器可用的本机中文语音。
+运行依赖包含 Three.js 和 RoomEnvironment（MIT）、Rapier 3D（Apache-2.0）、fflate（MIT）。
+本地开发工具包括 esbuild、Playwright。
+
+three
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+@dimforge/rapier3d-compat
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright 2020 Dimforge EURL
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+fflate
+MIT License
+
+Copyright (c) 2026 Arjun Barrett
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.</template></body></html>

@@ -1,0 +1,24 @@
+彩铅陆空战 · 声音来源
+
+游戏和实录使用以下 Freesound 环境与机械声音，经过剪裁、变速、滤波及动态混音。仅作为游戏音效使用，不代表特定装备的实录。游戏、代码及其他素材不在下列许可范围内。
+
+Tank Engine Loop.flac by qubodup (diesel.mp3)
+https://freesound.org/people/qubodup/sounds/200303/
+CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+
+jetengine loop.aif by smidoid (jet.mp3)
+https://freesound.org/people/smidoid/sounds/128614/
+CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+
+Helicopter Rotor Loop.flac by qubodup (rotor.mp3)
+https://freesound.org/people/qubodup/sounds/187681/
+CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+
+Cannon Shot by qubodup (cannon.mp3)
+https://freesound.org/people/qubodup/sounds/187767/
+CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+
+Sonic boom from Falcon 9 rocket landing by g0ggs (sonic.mp3)
+https://freesound.org/people/g0ggs/sounds/668561/
+CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+截取 1.874 至 4.054 秒的双响与余音，淡入淡出、变速并混合低频。

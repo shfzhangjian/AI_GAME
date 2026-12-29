@@ -1,0 +1,17 @@
+{
+  "name": "极昼行动 · POLAR RELAY",
+  "short_name": "极昼行动",
+  "lang": "zh-CN",
+  "id": "./",
+  "scope": "./",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#091927",
+  "theme_color": "#091927",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="彩铅陆空战。扮演飞行员，在航母机库步行登机、滑入升降机、升至甲板并牵引就位。驾驶歼-15T、歼-15D 从福建舰弹射或从山东舰、辽宁舰滑跃起飞，与歼-35、空警-600、攻击-11 组成舰载机编队，完成防空、护航、电子干扰、雷达压制与反舰打击，返舰拦阻着舰。驾驶歼-16 或歼-16D，带领六机编队完成电子战突防、轰炸机护航、海空联合打击和空中加油。开启干扰、压制雷达、发射反辐射导弹，跟弹观察建筑倒塌。驾驶轰-6K、轰-6N，和歼-20、空警-500、运油-20 组成远程编队，空中加油、发射巡航导弹、轰炸海岛、反舰打击。驾驶运-20 空投空降兵和 03 式空降战车，亲自跳伞、开伞，落地后切换步兵与战车夺控机场。驾驶运-20 完成运输和空投，切换运油-20 或受油战机，在空中对接加油。指挥八机战队在海上会合。驾驶直-8 或直-20 从 075、076 起降，搭载海军陆战队或特种兵，机降或索降后切换队员执行突击、渗透、救援与协同登陆。操控云阙空间站与星澜卫星，交会对接、对地观测和星地中继。选择海军陆战队或特种兵，搭乘 05 式步兵战车、运输直升机或气垫登陆艇，进行抢滩登陆、海岛夺控、城市巷战和陆空协同作战。独立驾驶 05 式两栖突击车和步兵战车，选择 075 或 076 搭乘气垫艇出发，水上航渡、抢滩登陆、海岛夺控，呼叫武直-10 陆空协同。驾驶攻击-11、翼龙-2、彩虹-5 在 076 起降，侦察、标记和打击目标，操纵气垫登陆艇与战车协同上岸。驾驶 075 和 076 两栖攻击舰，放飞直升机、无人机，随气垫艇登陆，切换两栖战车。驾驶空警-600、空警-500 引导双机截击。驾驶 093 核潜艇与 039A 常规潜艇，水下伏击、反潜作战、航母护航。驾驶福建舰、山东舰或辽宁舰，指挥舰载机起降，切换歼-15 与歼-35 参与编队作战和海空打击。41 个入口、20 条路线、180 项任务。"
+    />
+    <meta name="theme-color" content="#fbf9ee" />
+    <title>彩铅陆空战</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='%23ffca28' stroke='%23173561' stroke-width='2' d='M2 19L42 5 31 41 22 26 11 34 13 23zM13 23L42 5 22 26'/%3E%3C/svg%3E"
+    />
+    <script type="module" crossorigin src="./assets/index-DZdwJCQn.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DavogEty.css">
+  </head>
+  <body>
+    <canvas id="sky"></canvas>
+    <canvas id="edges"></canvas>
+    <canvas id="hud"></canvas>
+    <main id="menu" hidden>
+      <nav id="fleet" aria-label="选择兵种和装备"></nav>
+      <section id="missions">
+        <div id="brand">
+          <canvas id="logo" role="img" aria-label="彩铅陆空战"></canvas>
+
+          <div id="motto">方格纸上的海陆空</div>
+        </div>
+        <nav id="list" aria-label="选择任务"></nav>
+      </section>
+      <aside id="brief">
+        <div id="briefTop"><span id="place"></span><span id="best"></span></div>
+        <div id="goal"></div>
+        <div id="flyChoice" hidden>
+          <button id="manualFly">自由驾驶</button>
+          <button id="watchFly">地面观测 · 低空通场</button>
+        </div>
+      </aside>
+      <section id="options">
+        <div id="jetCard" class="paper">
+          <div class="tab">作战配置</div>
+          <div id="selectJet">
+            <button id="prev" aria-label="上一款"></button><strong id="jetName"></strong
+            ><button id="next" aria-label="下一款"></button>
+          </div>
+          <div id="desc"></div>
+          <div id="stats"></div>
+          <div id="loadout"></div>
+        </div>
+        <div id="level" class="paper">
+          <div class="tab">任务难度</div>
+          <div id="difficulty"><button>简单</button><button>普通</button><button>困难</button></div>
+        </div>
+        <button id="start">出击！</button>
+        <div class="row">
+          <button class="minor" id="controls">操控</button><button class="minor" id="settings">设置</button>
+        </div>
+      </section>
+    </main>
+    <div id="playUI" hidden>
+      <button id="pause" aria-label="暂停">Ⅱ</button>
+      <button id="finish" hidden>结束任务</button>
+      <nav id="passKeys" aria-label="低空通场" hidden>
+        <button id="nextFly" class="minor">换速度</button>
+        <button id="flyCam" class="minor">换机位</button>
+        <button id="exitFly" class="minor">自由驾驶</button>
+      </nav>
+      <nav id="deckBar" aria-label="舰载机起降、编队与武器" hidden></nav>
+      <nav id="ewBar" aria-label="电子战编队、干扰与武器" hidden></nav>
+      <nav id="bomberBar" aria-label="轰炸机编队与武器" hidden></nav>
+      <nav id="paraBar" aria-label="空降与地面作战" hidden></nav>
+      <nav id="pengBar" aria-label="鲲鹏飞行操作" hidden></nav>
+      <nav id="wingBar" aria-label="空中战队指挥" hidden></nav>
+      <nav id="command" aria-label="指挥" hidden></nav>
+      <div id="touch" hidden>
+        <div id="stick"><span></span></div>
+        <div id="thrust"></div>
+        <div id="weapons"></div>
+        <div id="other"></div>
+      </div>
+    </div>
+    <div id="texture"></div>
+    <div id="modal" hidden><article class="paper" role="dialog" aria-modal="true"></article></div>
+    <div id="loading">
+      <div>彩铅<b>陆空战</b></div>
+      <span>正在铺开方格纸…</span>
+    </div>
+  </body>
+</html>

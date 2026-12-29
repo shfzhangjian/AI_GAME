@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>低多边形城市 · Three.js 等距城市场景</title>
+  <link rel="stylesheet" href="./css/style.css" />
+
+  
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./libs/three.module.js",
+        "three/addons/": "./libs/addons/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="app"></div>
+
+  
+  <aside id="hud-overhead" class="panel">
+    <h1>🏙️ 低多边形城市</h1>
+    <p>
+      鼠标<b>悬停发光圆圈</b>可预览城区，<b>点击</b>即可进入第一人称视角。<br />
+      🖱️ 左键拖拽旋转 · 滚轮缩放 · 右键平移
+    </p>
+  </aside>
+
+  
+  <div id="minimap" class="hidden"><canvas></canvas></div>
+
+  
+  <div id="weapon-hud" class="hidden">
+    <div id="ammo">∞</div>
+    <div class="wslots">
+      <div class="wslot"><b>1</b>锤子</div>
+      <div class="wslot"><b>2</b>冲锋枪</div>
+      <div class="wslot"><b>3</b>狙击枪</div>
+      <div class="wslot"><b>4</b>火箭筒</div>
+    </div>
+    <div class="whint">1~4 切枪 · R 装填 · 右键瞄准镜</div>
+  </div>
+
+  
+  <div id="scope" class="hidden"></div>
+
+  
+  <div id="hit-flash"></div>
+
+  
+  <div id="hp-bar" class="hidden"><div id="hp-fill"></div></div>
+  <div id="damage-vignette"></div>
+  <div id="death-msg" class="hidden">☠ 你被击倒了</div>
+
+  
+  <div id="hud-fp" class="hidden">
+    <div class="crosshair"></div>
+    <div class="fp-hint">
+      <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 移动 ·
+      <kbd>Shift</kbd> 奔跑 · 移动鼠标转向 · <kbd>Esc</kbd> 退出第一人称
+    </div>
+  </div>
+
+  
+  <div id="zone-label" class="hidden"></div>
+
+  
+  <div id="boot-error" class="panel hidden">
+    <h1>⚠️ 加载失败</h1>
+    <p id="boot-error-msg"></p>
+    <p>请通过本地服务器打开本页，例如在项目目录执行：<br /><code>npx serve .</code> 或 <code>python -m http.server 8000</code></p>
+  </div>
+
+  <script>window.addEventListener("error",e=>{const box=document.getElementById("boot-error"),msg=document.getElementById("boot-error-msg");box&&msg&&!window.__cityBooted&&(msg.textContent=String(e.message||e.error||"未知错误"),box.classList.remove("hidden"))},{once:!0});
+</script>
+  <script type="module" src="./runtime/main.js"></script>
+</body>
+</html>

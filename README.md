@@ -8,15 +8,15 @@
 
 | 试玩 | 目标 | 实机录像 |
 | --- | --- | --- |
-| [四行仓库](https://shfzhangjian.github.io/AI_GAME/meridian/?mission=sihang) | 八波塔防，建造重机枪、反坦克炮和高射炮，在室内与战壕手动射击，顶住舰炮后过桥撤离。 | [30 秒](https://shfzhangjian.github.io/AI_GAME/meridian/media/sihang.mp4) |
+| [四行仓库](https://shfzhangjian.github.io/AI_GAME/meridian/?mission=sihang) | 第一人称穿行六层仓库、楼梯、屋顶与战壕，阻击破墙、攀窗与夜袭。也可指挥八波塔防，经东墙烟纸店撤离。 | [60 秒步战实录](https://shfzhangjian.github.io/AI_GAME/meridian/media/sihang.mp4) |
 | [哈瓦那潮汐](https://shfzhangjian.github.io/AI_GAME/meridian/?mission=cuba) | 指挥美国舰队登陆、夺港，接应三类海运补给。步兵与装甲协同控制指挥部 12 秒。 | [2 分 34 秒](https://shfzhangjian.github.io/AI_GAME/meridian/media/havana.mp4) |
 | [逆潮](https://shfzhangjian.github.io/AI_GAME/meridian/?mission=counter) | 在三处虚构战区共享能量，调度无人机群、导弹与地面分队。105 秒内三线都要达到 6 格并保持 6 秒。 | [44 秒](https://shfzhangjian.github.io/AI_GAME/meridian/media/counter.mp4) |
 
-[动作与建筑破坏测试 · 15 秒](https://shfzhangjian.github.io/AI_GAME/meridian/media/motion-check.mp4)　·　[哈瓦那城市图](https://shfzhangjian.github.io/AI_GAME/meridian/?atlas=havana)　·　[东京湾遭遇战](https://shfzhangjian.github.io/AI_GAME/meridian/?view=encounter&nation=CHN)　·　[Windows x64 离线版](https://github.com/shfzhangjian/AI_GAME/releases/download/v1/Meridian-Sihang-Defense-Windows-x64.zip)
+[动作与建筑破坏测试 · 15 秒](https://shfzhangjian.github.io/AI_GAME/meridian/media/motion-check.mp4)　·　[哈瓦那城市图](https://shfzhangjian.github.io/AI_GAME/meridian/?atlas=havana)　·　[东京湾遭遇战](https://shfzhangjian.github.io/AI_GAME/meridian/?view=encounter&nation=CHN)　·　[Windows x64 离线版](https://github.com/shfzhangjian/AI_GAME/releases/download/v1/Meridian-Sihang-Patrol-Windows-x64.zip)
 
 [士兵半速动作与关节对照 · 12 秒](https://shfzhangjian.github.io/AI_GAME/meridian/media/sihang-motion.mp4)
 
-《四行仓库》取材于历史，街区、编制、空袭、战列舰炮击与武器升级按玩法改编。加勒比海两条任务为虚构剧情。城市地形取材于公开地图，军事部署与低轨监视画面由游戏模拟。部分装备沿用游戏内现有模型。
+《四行仓库》参考[上海四行仓库抗战纪念馆](https://m.thepaper.cn/baijiahao_25066761)与[《淞沪抗战纪实》馆藏说明](https://www.filmarchive.gov.hk/sc/web/hkfa/2025/cmwnr/pe-event-2025-cmwnr-fs-film01.html)。半封窗口、二楼西北角夜袭与烟纸店出口取自史料。多次突入、街区、编制、空袭、战列舰炮击与武器升级按玩法改编。加勒比海两条任务为虚构剧情。城市地形取材于公开地图，军事部署与低轨监视画面由游戏模拟。部分装备沿用游戏内现有模型。
 
 哈瓦那游戏地图使用 [OpenFreeMap](https://openfreemap.org/) 和 [OpenMapTiles](https://openmaptiles.org/) 数据，© [OpenStreetMap 贡献者](https://www.openstreetmap.org/copyright)。[派生地图数据](https://shfzhangjian.github.io/AI_GAME/meridian/cities/survey-havana.bin) 按 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) 许可。高程来自 [Mapzen Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) 及其[上游数据集](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)。
 

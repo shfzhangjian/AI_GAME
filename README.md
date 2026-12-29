@@ -8,11 +8,11 @@
 
 | 试玩 | 目标 | 实机录像 |
 | --- | --- | --- |
-| [四行仓库](https://shfzhangjian.github.io/AI_GAME/meridian/?mission=sihang) | 在枪炮声中跟随送弹兵和担架队穿过仓内。虚构炮战「西街阻击」与「屋顶防空」可直接操作火炮。另可体验六层步战和八波塔防。 | [54 秒实机 · 仓内支援与炮战](https://shfzhangjian.github.io/AI_GAME/meridian/media/sihang.mp4?v=sh5) |
+| [四行仓库](https://shfzhangjian.github.io/AI_GAME/meridian/?mission=sihang) | 跟随守军运送弹药，接手西街火炮阻击伴随步兵的坦克群，或与屋顶守军迎击双机投弹。两项炮战均为虚构。另可体验六层步战和八波塔防。 | [61 秒实机 · 突击组与炮位守军](https://shfzhangjian.github.io/AI_GAME/meridian/media/sihang.mp4?v=sh6) |
 | [哈瓦那潮汐](https://shfzhangjian.github.io/AI_GAME/meridian/?mission=cuba) | 指挥美国舰队登陆、夺港，接应三类海运补给。步兵与装甲协同控制指挥部 12 秒。 | [2 分 34 秒](https://shfzhangjian.github.io/AI_GAME/meridian/media/havana.mp4) |
 | [逆潮](https://shfzhangjian.github.io/AI_GAME/meridian/?mission=counter) | 在三处虚构战区共享能量，调度无人机群、导弹与地面分队。105 秒内三线都要达到 6 格并保持 6 秒。 | [44 秒](https://shfzhangjian.github.io/AI_GAME/meridian/media/counter.mp4) |
 
-[动作与建筑破坏测试 · 15 秒](https://shfzhangjian.github.io/AI_GAME/meridian/media/motion-check.mp4)　·　[哈瓦那城市图](https://shfzhangjian.github.io/AI_GAME/meridian/?atlas=havana)　·　[东京湾遭遇战](https://shfzhangjian.github.io/AI_GAME/meridian/?view=encounter&nation=CHN)　·　[Windows x64 离线版](https://github.com/shfzhangjian/AI_GAME/releases/download/v1/Meridian-Sihang-Relay-Windows-x64.zip)
+[动作与建筑破坏测试 · 15 秒](https://shfzhangjian.github.io/AI_GAME/meridian/media/motion-check.mp4)　·　[哈瓦那城市图](https://shfzhangjian.github.io/AI_GAME/meridian/?atlas=havana)　·　[东京湾遭遇战](https://shfzhangjian.github.io/AI_GAME/meridian/?view=encounter&nation=CHN)　·　[Windows x64 离线版](https://github.com/shfzhangjian/AI_GAME/releases/download/v1/Meridian-Sihang-Guard-Windows-x64.zip)
 
 [士兵半速动作与关节对照 · 12 秒](https://shfzhangjian.github.io/AI_GAME/meridian/media/sihang-motion.mp4)
 

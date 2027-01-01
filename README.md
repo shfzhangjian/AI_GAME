@@ -4,6 +4,14 @@
 
 大厅收录 110 个入口，支持分类、搜索和本机收藏。网页运行时会加载模型、着色器和声音。大型游戏建议使用开启硬件加速的新版 Chrome 或 Edge。部分游戏另提供 Windows、局域网或离线版本，详情页列出了对应下载。
 
+## 尘线行动 V7.2 · 零点电台
+
+[在线试玩](https://shfzhangjian.github.io/AI_GAME/dustline/#brief=relay,signal)　·　[30 秒实机预览](https://shfzhangjian.github.io/AI_GAME/hub/previews/dustline.mp4?v=72)　·　[下载 Windows x64 便携版（EXE，33 MB）](https://github.com/shfzhangjian/AI_GAME/releases/download/v1/Dustline-v7.2-Windows-x64.zip)　·　[操作指南](./dustline/controls.txt)
+
+潜入赤峡截收信号，接回雾谷的两名报务员，再守住码头信标。按 **B** 切换第一人称、**X** 切换越肩、**F4** 呼叫掩护组。守卫会转移到掩体后反击，交替压制并包抄。队友会在桥头让路，护送队伍沿桥面过河。
+
+网页首次载入约 34 MB。Windows 版需完整解压，保留同目录的 DLL 和 game 文件夹，再双击 `Dustline.exe`。程序未签名，运行环境见[安装说明](./dustline/controls.txt)。[资源署名](./dustline/credits.txt)
+
 ## 经纬纪元 · 四行仓库与加勒比海双任务
 
 | 试玩 | 目标 | 实机录像 |

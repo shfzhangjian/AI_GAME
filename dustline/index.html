@@ -1,1 +1,104 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>尘线行动 · DUSTLINE</title><body style="margin:0;background:#08121b;color:#e0e9ed;font:14px system-ui"><main style="display:grid;place-content:center;min-height:100dvh;text-align:center"><div>尘线行动 · DUSTLINE</div><p id="boot">正在载入游戏…</p></main><script>(async()=>{try{const r=await fetch("./play.bin");if(!r.ok)throw Error(r.status);const h=await new Response(r.body.pipeThrough(new DecompressionStream("gzip"))).text();document.open();document.write(h);document.close()}catch{document.getElementById("boot").innerHTML='游戏载入失败，请使用新版浏览器。<a style="color:#83d4c4" href="">重试</a>'}})()</script></body></html>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1016">
+<title>尘线行动 V7.2 · 零点电台</title>
+<meta name="description" content="潜入赤峡、护送报务员过桥、守住码头信标。立即试玩尘线行动 V7.2 三章战役，支持第一人称、越肩与俯瞰。">
+<meta property="og:title" content="尘线行动 V7.2 · 零点电台">
+<meta property="og:image" content="https://shfzhangjian.github.io/AI_GAME/hub/art/dustline.webp">
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#fff;background:#0b1016;font:16px/1.55 "Microsoft YaHei",system-ui,sans-serif}
+main{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;justify-content:space-between;gap:clamp(20px,5vh,60px);padding:clamp(24px,6vh,80px) clamp(24px,7vw,150px);background:linear-gradient(90deg,#07101aef,rgba(7,16,26,.6) 44%,transparent 92%),linear-gradient(0deg,#081017ed,transparent 60%),url(../hub/art/dustline.webp) 62% center/cover}
+header,footer,.row{display:flex;align-items:center;gap:1.3em;flex-wrap:wrap}
+header{font-size:clamp(15px,1.4vw,21px);letter-spacing:.14em;font-weight:800}
+header svg{width:2.15em;color:#ffbc56}
+header span{font:600 14px monospace;letter-spacing:.05em;color:#fac26e;border-left:1px solid #ffffff59;padding-left:1.4em}
+section{width:min(100%,480px)}
+h1{font-size:clamp(42px,6vw,86px);line-height:1.12;margin:0 0 .28em;letter-spacing:.045em}
+p{color:#e0e5ea;letter-spacing:.04em;font-size:clamp(14px,1.3vw,18px);margin:0 0 3.4em}
+.row{justify-content:space-between;font-size:14px;gap:.5em}
+output{font:700 16px monospace;color:#ffca77}
+progress{display:block;appearance:none;border:none;width:100%;height:4px;background:#ffffff36;margin-top:14px;color:#ffb642}
+progress::-webkit-progress-bar{background:transparent}
+progress::-webkit-progress-value{background:#ffb642}
+progress::-moz-progress-bar{background:#ffb642}
+footer{font-size:14px;gap:1.7em}
+a{color:#e1e6eb;text-decoration:none}
+a:focus-visible,a:hover,#retry{color:#ffca77;text-decoration:underline;text-underline-offset:.4em}
+@media(max-height:500px){main{padding-block:16px;gap:18px}p{margin-bottom:1em}h1{font-size:38px}}
+</style>
+</head>
+<body>
+<main>
+  <header><svg viewBox="0 0 48 36" fill="currentColor" aria-hidden="true"><path d="M12 2h25l9 10-8 22H20l3-8h9l5-12-4-4H9ZM8 14h17l-3 8h-8l-5 12H0Z"/></svg>尘线行动<span>V7.2</span></header>
+  <section>
+    <h1>零点电台</h1>
+    <p>赤峡截讯　／　林地护送　／　码头坚守</p>
+    <div class="row"><span id="status" role="status">正在载入战区资源</span><output id="amount" aria-live="off">0%</output><a id="retry" href="" hidden>重新载入</a></div>
+    <progress aria-label="载入进度" max="100" value="0"></progress>
+    <noscript>请启用 JavaScript，或下载 Windows 版。</noscript>
+  </section>
+  <footer><a href="../">返回大厅</a><a href="../hub/previews/dustline.mp4?v=72">实机预览</a><a href="https://github.com/shfzhangjian/AI_GAME/releases/download/v1/Dustline-v7.2-Windows-x64.zip">下载 Windows 版</a></footer>
+</main>
+<script>
+(async () => {
+  const status = document.querySelector('#status'), amount = document.querySelector('#amount')
+  const progress = document.querySelector('progress'), retry = document.querySelector('#retry')
+  const sizes = [11000000, 11000000, 11000000, 1339780]
+  const total = sizes.reduce((a,b) => a+b, 0)
+  const received = sizes.map(() => 0)
+  const abort = new AbortController()
+  const refresh = () => {
+    const percent = Math.floor(received.reduce((a,b) => a+b, 0) * 100 / total)
+    progress.value = percent
+    amount.textContent = percent + '%'
+  }
+  async function part(size, i) {
+    const url = './play' + (i ? i+1 : '') + '.bin?v=72'
+    for (let attempt=0; attempt<2; attempt++) {
+      try {
+        const result = await fetch(url, {signal:abort.signal, cache:attempt?'reload':'default'})
+        if (!result.ok) throw Error('HTTP '+result.status)
+        const reader = result.body.getReader(), bytes = new Uint8Array(size)
+        received[i]=0
+        while (true) {
+          const {done,value} = await reader.read()
+          if (done) break
+          bytes.set(value, received[i])
+          received[i] += value.length
+          refresh()
+        }
+        if (received[i]!==size) throw Error('Incomplete download')
+        return bytes
+      } catch (error) {
+        if (attempt || abort.signal.aborted) throw error
+      }
+    }
+  }
+  try {
+    if (!window.DecompressionStream) throw Error('Unsupported browser')
+    const parts = await Promise.all(sizes.map(part))
+    status.textContent = '正在准备战区'
+    const stream = new Blob(parts).stream().pipeThrough(new DecompressionStream('gzip'))
+    const game = await new Response(stream).text()
+    if (!game.startsWith('<!doctype html>') || !game.includes('零点电台 7.2')) throw Error('Wrong build')
+    document.open()
+    document.write(game)
+    document.close()
+  } catch (error) {
+    abort.abort()
+    console.error(error)
+    status.textContent = window.DecompressionStream ? '载入中断，请检查网络后重试。' : '请使用新版 Chrome、Edge 或 Safari。'
+    progress.hidden = amount.hidden = true
+    retry.href = location.href
+    retry.hidden = false
+    retry.onclick = event => { event.preventDefault(); location.reload() }
+  }
+})()
+</script>
+</body>
+</html>
